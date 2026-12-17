@@ -6,4 +6,4 @@ A tap game. Ten seconds to land as many taps as you can, with a live counter, a 
 
 > لعبة دوس: عندك 10 ثواني تجمع فيهم أكبر عدد دوسات، بعدّاد حي ونتيجة نهائية بتتسجل، وزرار تبدأ من جديد تحدى نفسك.
 
-Built with plain HTML, CSS and JavaScript: no frameworks, no build step. Part of [Mimo](https://ahmedemad0311.github.io/Ahmed-Qunana-Portfolio/), 350 live web projects by [Ahmed Qunana](https://github.com/ahmedemad0311).
+Built with plain HTML, CSS and JavaScript: no frameworks, no build step. Part of [Mimo](https://ahmedemad0311.github.io/Ahmed-Qunana-Portfolio/), 355 live web projects by [Ahmed Qunana](https://github.com/ahmedemad0311).
